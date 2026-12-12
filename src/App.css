@@ -1,0 +1,51 @@
+.app {
+  display: flex;
+  min-height: 100vh;
+  text-align: left;
+}
+
+.app-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  width: 200px;
+  padding: 16px;
+  border-right: 1px solid var(--border);
+}
+
+.app-nav button {
+  padding: 8px 10px;
+  text-align: left;
+  font: inherit;
+  font-size: 0.9em;
+  border: none;
+  border-radius: 6px;
+  background: none;
+  color: var(--text-h);
+  cursor: pointer;
+}
+
+.app-nav button:disabled {
+  color: var(--text);
+  opacity: 0.5;
+  cursor: default;
+}
+
+.app-nav button.is-active {
+  background: var(--accent-bg);
+  color: var(--accent);
+}
+
+.app-main {
+  flex: 1;
+  padding: 24px 32px;
+}
+
+.demo-panel {
+  margin-top: 280px;
+  padding: 12px;
+  border: 1px dashed var(--border);
+  border-radius: 8px;
+  max-width: 360px;
+  font-size: 0.9em;
+}

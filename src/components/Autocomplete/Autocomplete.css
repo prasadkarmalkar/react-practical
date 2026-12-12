@@ -1,0 +1,61 @@
+/* Starter styles. Change them as you like. */
+.ac {
+  position: relative;
+  width: 360px;
+}
+
+.ac-input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px 12px;
+  font: inherit;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--bg);
+  color: var(--text-h);
+}
+
+.ac-input:focus {
+  outline: 2px solid var(--accent-border);
+  outline-offset: 1px;
+}
+
+.ac-list {
+  position: absolute;
+  top: calc(100% + 4px);
+  left: 0;
+  right: 0;
+  max-height: 240px;
+  overflow-y: auto;
+  margin: 0;
+  padding: 4px;
+  list-style: none;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  box-shadow: var(--shadow);
+  z-index: 10;
+  text-align: left;
+}
+
+.ac-option {
+  padding: 8px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  color: var(--text-h);
+}
+
+.ac-option.is-active {
+  background: var(--accent-bg);
+}
+
+.ac-option mark {
+  background: none;
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.ac-status {
+  padding: 8px 10px;
+  font-size: 0.9em;
+}
