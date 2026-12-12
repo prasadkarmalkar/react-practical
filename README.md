@@ -1,16 +1,52 @@
-# React + Vite
+# React Practice: Machine-Coding Components
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A set of React + TypeScript machine-coding exercises, one per component. Each one has a written spec, a demo page, and an implementation built with React hooks only (no UI or data-fetching libraries).
 
-Currently, two official plugins are available:
+Built with React 19, TypeScript and Vite.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Getting started
 
-## React Compiler
+```bash
+npm install
+npm run dev        # start the dev server
+```
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Open the URL Vite prints. The nav bar at the top switches between the components; ones not built yet are disabled.
 
-## Expanding the ESLint configuration
+| Script | What it does |
+|---|---|
+| `npm run dev` | Start the dev server with hot reload |
+| `npm run build` | Type-check and build for production into `dist/` |
+| `npm run typecheck` | Run the TypeScript compiler without building |
+| `npm run lint` | Run ESLint |
+| `npm run preview` | Serve the production build locally |
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Components
+
+Each component's spec, acceptance checklist and interview questions are in its `PROBLEM.md`.
+
+| # | Component | Covers | Status |
+|---|---|---|---|
+| 1 | [Autocomplete](src/components/Autocomplete/PROBLEM.md) | Debounce, caching, race conditions, keyboard navigation, ARIA combobox | ✅ Done (stretch goals open) |
+
+## Project structure
+
+```
+src/
+├── api/              Mock APIs used by the demos
+├── components/
+│   └── <Name>/
+│       ├── PROBLEM.md       Spec for the exercise
+│       ├── <Name>.tsx       The component
+│       ├── <Name>Demo.tsx   Demo page
+│       └── <Name>.css
+├── hooks/            Shared custom hooks
+├── types/            Shared types
+└── App.tsx           Nav that lists each component's demo
+```
+
+## Adding a new component
+
+1. Create `src/components/<Name>/` with a `PROBLEM.md` spec, the component and a `<Name>Demo.tsx`.
+2. Register the demo in the `COMPONENTS` list in [`src/App.tsx`](src/App.tsx).
+3. Add a row to the Components table above.
