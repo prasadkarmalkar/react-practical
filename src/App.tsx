@@ -1,5 +1,6 @@
 import { useState, type ComponentType } from 'react'
 import AutocompleteDemo from './components/Autocomplete/AutocompleteDemo'
+import InfiniteListDemo from './components/InfiniteList/InfiniteListDemo'
 import './App.css'
 
 // Machine-coding pack: add each component here as you build it.
@@ -11,7 +12,7 @@ interface ComponentEntry {
 
 const COMPONENTS: ComponentEntry[] = [
   { key: 'autocomplete', label: '1. Autocomplete', Demo: AutocompleteDemo },
-  { key: 'c2', label: '2. —' },
+  { key: 'infinite-list', label: '2. Infinite list', Demo: InfiniteListDemo },
   { key: 'c3', label: '3. —' },
   { key: 'c4', label: '4. —' },
   { key: 'c5', label: '5. —' },

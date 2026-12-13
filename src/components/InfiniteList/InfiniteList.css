@@ -1,0 +1,74 @@
+/* Starter styles. Change them as you like. */
+.il {
+  position: relative;
+  width: 480px;
+  overflow-y: auto;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--bg);
+}
+
+.il:focus-visible {
+  outline: 2px solid var(--accent-border);
+  outline-offset: 1px;
+}
+
+/* Part 2: full-height spacer that gives the scrollbar its real size. */
+.il-inner {
+  position: relative;
+  width: 100%;
+}
+
+/* Part 2: rows are absolutely positioned inside .il-inner and moved with transform. */
+.il-row {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  box-sizing: border-box;
+}
+
+/* Part 1: rows in normal document flow. */
+.il-row.is-static {
+  position: static;
+}
+
+/* 1px tall marker at the end of the list. In Part 2 give it `top: totalHeight`. */
+.il-sentinel {
+  height: 1px;
+}
+
+.il-inner .il-sentinel {
+  position: absolute;
+  left: 0;
+  right: 0;
+}
+
+.il-status {
+  padding: 12px;
+  text-align: center;
+  font-size: 0.9em;
+}
+
+/* Used by the demo's renderItem. */
+.feed-card {
+  height: 100%;
+  box-sizing: border-box;
+  padding: 10px 14px;
+  border-bottom: 1px solid var(--border);
+  overflow: hidden;
+}
+
+.feed-card h3 {
+  margin: 0 0 2px;
+  font-size: 0.95em;
+  color: var(--text-h);
+}
+
+.feed-card p {
+  margin: 0;
+  font-size: 0.85em;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}

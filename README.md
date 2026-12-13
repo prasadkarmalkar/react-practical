@@ -28,6 +28,7 @@ Each component's spec, acceptance checklist and interview questions are in its `
 | # | Component | Covers | Status |
 |---|---|---|---|
 | 1 | [Autocomplete](src/components/Autocomplete/PROBLEM.md) | Debounce, caching, race conditions, keyboard navigation, ARIA combobox | ✅ Done (stretch goals open) |
+| 2 | [Infinite list](src/components/InfiniteList/PROBLEM.md) | IntersectionObserver, cursor pagination, list virtualization | ✅ Done (stretch goals open) |
 
 ## Project structure
 
